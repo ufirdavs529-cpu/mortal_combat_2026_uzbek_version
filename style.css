@@ -1,0 +1,42 @@
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHfXV8kSUCz7uSY4ssi71_pv9EKL82DxMagoTawu8mMLud02tx9wh91bI&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.i1{
+    position: absolute;
+    top: 160px;
+}
+
+.i2{
+    position: absolute;
+    top: 160px;
+    right: 0;
+}
+.joistik1{
+    position: absolute;
+    top: 70px;
+    left: 50px;
+    text-align: center;
+}
+.b1, .b2, .b3{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 50vh;
+}
+.joistik2{
+    position: absolute;
+    top: 70px;
+    right: 50px;
+    text-align: center;
+}
+.b1, .b2, .b3{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 50vh;
+}
